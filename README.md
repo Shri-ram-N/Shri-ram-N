@@ -6,7 +6,7 @@
 
 # 👋 Hi, I'm Shri Ram
 
-### Aspiring Software Developer | Frontend & Python
+### Aspiring Software Developer | Full stack
 
 I'm an aspiring software developer focused on building practical applications
 and strengthening my programming and problem-solving skills through hands-on development.
@@ -16,7 +16,7 @@ and strengthening my programming and problem-solving skills through hands-on dev
 ## About Me
 
 - Interested in Frontend Development and Web Technologies
-- Learning and building with Python
+- Learning and building with Python and Java
 - Developing responsive and user-focused web interfaces
 - Using Git and GitHub for version control
 - Continuously improving my programming and problem-solving skills
@@ -27,7 +27,7 @@ and strengthening my programming and problem-solving skills through hands-on dev
 ## Technical Skills
 
 **Languages & Web**  
-HTML • CSS • JavaScript • Python
+HTML • CSS • JavaScript • Python • Java
 
 **Tools**  
 Git • GitHub
@@ -36,7 +36,7 @@ Git • GitHub
 
 ## Currently Learning
 
-JavaScript • Python • Software Development Practices
+Java • JavaScript • Python • Software Development Practices
 
 ---
 
