@@ -1,50 +1,62 @@
-<div align="center">
+ <div align="center">
 
-<img src="./gitprofile.png" alt="Shri Ram N - Aspiring Software Developer">
+<img src="./gitprofile.png" alt="Shri Ram N - Aspiring Java Developer">
 
 </div>
 
 # 👋 Hi, I'm Shri Ram
 
-### Aspiring Software Developer | Full stack
+### Aspiring Java Developer | Software Engineering Enthusiast
 
-I'm an aspiring software developer focused on building practical applications
-and strengthening my programming and problem-solving skills through hands-on development.
+I'm an aspiring Java developer passionate about building reliable software, understanding core computer science concepts, and solving real-world problems through programming.
 
 ---
 
 ## About Me
 
-- Interested in Frontend Development and Web Technologies
-- Learning and building with Python and Java
-- Developing responsive and user-focused web interfaces
-- Using Git and GitHub for version control
-- Continuously improving my programming and problem-solving skills
-- Learning through projects, experimentation, and consistent practice
+- Focused on Java development and backend engineering
+- Strengthening my understanding of Object-Oriented Programming and Data Structures
+- Exploring database management and SQL
+- Building practical applications to improve my development skills
+- Using Git and GitHub for version control and collaboration
+- Interested in software architecture, system design, and scalable applications
 
 ---
 
 ## Technical Skills
 
-**Languages & Web**  
-HTML • CSS • JavaScript • Python • Java
+**Programming Languages**
 
-**Tools**  
+Java • Python • JavaScript
+
+**Database**
+
+SQL • MySQL
+
+**Web Technologies**
+
+HTML • CSS • JavaScript • JQuery 
+
+**Tools & Version Control**
+
 Git • GitHub
 
 ---
 
 ## Currently Learning
 
-Java • JavaScript • Python • Software Development Practices
+- Advanced Java and Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management Systems
+- Backend Development
+- Computer Science Fundamentals
 
 ---
 
 ## Career Goal
 
-To grow into a well-rounded software developer by continuously learning,
-building meaningful projects, and solving real-world problems.
+To become a skilled software engineer capable of designing and building scalable, reliable, and maintainable software systems while continuously exploring new technologies and engineering practices.
 
 ---
 
-*Always learning. Always building. Always improving.*
+*Building fundamentals. Writing better code. Engineering better solutions.*
