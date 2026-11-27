@@ -4,7 +4,7 @@
 
 </div>
 
-# 👋 Hi, I'm Shri Ram
+# Hi, I'm Shri Ram
 
 ### Aspiring Java Developer | Software Engineering Enthusiast
 
