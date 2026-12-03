@@ -2,8 +2,6 @@
 
 <img src="./gitprofile.png" alt="Shri Ram N - Machine Learning and Software Engineering" />
 
-# Hi, I'm Shri Ram N
-
 *Exploring machine learning, understanding algorithms, and building intelligent systems.*
 
 </div>
