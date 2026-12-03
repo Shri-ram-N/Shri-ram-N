@@ -23,9 +23,7 @@ I'm a developer passionate about understanding how intelligent systems work — 
 
 **Machine Learning & Data Science**
 
-NumPy • Pandas • Scikit-learn
-
-Regression • Classification • Clustering • Anomaly Detection
+NumPy • Pandas • Scikit-learn • Regression • Classification • Clustering • Anomaly Detection
 
 **Programming Languages**
 
