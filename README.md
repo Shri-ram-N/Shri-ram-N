@@ -1,62 +1,83 @@
  <div align="center">
 
-<img src="./gitprofile.png" alt="Shri Ram N - Aspiring Java Developer">
+<img src="./gitprofile.png" alt="Shri Ram N - Machine Learning and Software Engineering" />
+
+# Hi, I'm Shri Ram N
+
+### Machine Learning • Python • Java • SQL
+
+*Exploring machine learning, understanding algorithms, and building intelligent systems.*
 
 </div>
-
-# Hi, I'm Shri Ram
-
-### Aspiring Java Developer | Software Engineering Enthusiast
-
-I'm an aspiring Java developer passionate about building reliable software, understanding core computer science concepts, and solving real-world problems through programming.
 
 ---
 
 ## About Me
 
-- Focused on Java development and backend engineering
-- Strengthening my understanding of Object-Oriented Programming and Data Structures
-- Exploring database management and SQL
-- Building practical applications to improve my development skills
-- Using Git and GitHub for version control and collaboration
-- Interested in software architecture, system design, and scalable applications
+I'm a developer passionate about understanding how intelligent systems work — from the mathematics behind machine learning algorithms to the engineering principles that make software reliable and scalable.
+
+- Exploring machine learning algorithms and their mathematical foundations
+- Working with Python for data analysis and model development
+- Understanding regression, classification, clustering, and anomaly detection
+- Studying data preprocessing, feature engineering, and model evaluation
+- Developing backend applications using Java
+- Exploring databases, system design, and core computer science concepts
 
 ---
 
-## Technical Skills
+## Technical Interests & Skills
+
+**Machine Learning & Data Science**
+
+NumPy • Pandas • Scikit-learn
+
+Regression • Classification • Clustering • Anomaly Detection
 
 **Programming Languages**
 
-Java • Python • JavaScript
+Python • Java • JavaScript
 
-**Database**
+**Backend Development**
 
-SQL • MySQL
+Core Java • Object-Oriented Programming • Java Collections • JDBC • Servlets
+
+**Databases**
+
+SQL • MySQL • PostgreSQL
 
 **Web Technologies**
 
-HTML • CSS • JavaScript • JQuery 
+HTML • CSS • JavaScript • jQuery
 
-**Tools & Version Control**
+**Tools & Platforms**
 
-Git • GitHub
+Git • GitHub • VS Code
 
 ---
 
-## Currently Learning
+## Currently Exploring
 
-- Advanced Java and Object-Oriented Programming
+- Mathematical foundations of Machine Learning
+- Supervised and unsupervised learning
+- Model evaluation and optimization
+- Feature engineering and data preprocessing
+- Deep Learning and neural networks
 - Data Structures and Algorithms
-- Database Management Systems
-- Backend Development
-- Computer Science Fundamentals
+- Java backend engineering
+- Database Management Systems and System Design
 
 ---
 
-## Career Goal
+## Beyond the Code
 
-To become a skilled software engineer capable of designing and building scalable, reliable, and maintainable software systems while continuously exploring new technologies and engineering practices.
+I enjoy going beyond simply using a technology. I like understanding the mathematics behind an algorithm, the logic behind a system, and the engineering decisions that make an implementation effective.
+
+My goal is to develop a strong foundation in machine learning and software engineering, and eventually build intelligent systems that solve meaningful problems.
 
 ---
 
-*Building fundamentals. Writing better code. Engineering better solutions.*
+<div align="center">
+
+*Understand the theory. Experiment with ideas. Build intelligent systems.*
+
+</div>
