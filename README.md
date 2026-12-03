@@ -1,6 +1,8 @@
- <div align="center">
+<div align="center">
 
 <img src="./gitprofile.png" alt="Shri Ram N - Machine Learning and Software Engineering" />
+
+<br />
 
 *Exploring machine learning, understanding algorithms, and building intelligent systems.*
 
@@ -10,7 +12,7 @@
 
 ## About Me
 
-I'm a developer passionate about understanding how intelligent systems work — from the mathematics behind machine learning algorithms to the engineering principles that make software reliable and scalable.
+I'm a developer passionate about understanding how intelligent systems work — from the mathematics behind machine learning algorithms to the engineering principles behind reliable software.
 
 - Exploring machine learning algorithms and their mathematical foundations
 - Working with Python for data analysis and model development
@@ -66,9 +68,7 @@ Git • GitHub • VS Code
 
 ## Beyond the Code
 
-I enjoy going beyond simply using a technology. I like understanding the mathematics behind an algorithm, the logic behind a system, and the engineering decisions that make an implementation effective.
-
-My goal is to develop a strong foundation in machine learning and software engineering, and eventually build intelligent systems that solve meaningful problems.
+I enjoy understanding not just how a technology works, but why it works. I believe strong engineering comes from combining theoretical understanding, experimentation, and practical implementation.
 
 ---
 
