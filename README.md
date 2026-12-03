@@ -4,8 +4,6 @@
 
 # Hi, I'm Shri Ram N
 
-### Machine Learning • Python • Java • SQL
-
 *Exploring machine learning, understanding algorithms, and building intelligent systems.*
 
 </div>
